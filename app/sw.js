@@ -1,4 +1,4 @@
-/* Universal Accounting Book web app 10.11.0 */
+/* Universal Accounting Book web app 10.12.0 */
 const C='fk-app-v1';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','../icons/apple-touch-icon.png','../icons/icon-192.png'])).catch(()=>{}));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(self.clients.claim());});
