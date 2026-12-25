@@ -1,23 +1,18 @@
-# 🐟 Fish Khata — Download
+# 📒 Universal Accounting Book — Download
 
-Machhli vyapariyon ke liye billing aur khata app. Internet ke bina chalti hai, aur data aapke hi phone/computer me rehta hai.
+One platform. Every business. Complete accounting — bills, khata, stock, GST and reports. Works offline.
 
-## ⬇️ Download
+**Website: https://mahi85180.github.io/universal-accounting-book/**
+
 **[Latest version yahan se download karein →](https://github.com/mahi85180/fish-khata-app/releases/latest)**
 
 | Device | File |
 |---|---|
-| 📱 Android | `Fish-Khata-…-android.apk` |
-| 🪟 Windows | `Fish-Khata-…-win-x64.exe` (installer) |
-| 🍎 Mac (M1/M2/M3/M4) | `Fish-Khata-…-mac-arm64.dmg` |
-| 🍎 Mac (Intel) | `Fish-Khata-…-mac-x64.dmg` |
+| 📱 Android | `Universal-Accounting-Book-…-android.apk` |
+| 🪟 Windows | `Universal-Accounting-Book-…-win-x64.exe` (installer) · `…-portable.exe` |
+| 🍎 Mac (M1/M2/M3/M4) | `Universal-Accounting-Book-…-mac-arm64.dmg` |
+| 🍎 Mac (Intel) | `Universal-Accounting-Book-…-mac-x64.dmg` |
+| 🐧 Linux | `Universal-Accounting-Book-…-linux-x86_64.AppImage` · `…-linux-amd64.deb` |
+| 📱 iPhone | Web app: website → iPhone → Safari → Add to Home Screen |
 
-## 🔑 Activation key
-App kholne par ek **Device Code** dikhega. Activation key ke liye WhatsApp karein: **+91 70009 91944**
-
-## Install help
-- **Android:** file kholein → "Install unknown apps" ko Allow karein → Install. Play Protect roke to "More details → Install anyway" dabayein.
-- **Windows:** "Windows protected your PC" aaye to **More info → Run anyway** dabayein.
-- **Mac:** app ko Applications me kheenchein. Pehli baar kholne par Mac roke to System Settings → Privacy & Security → **Open Anyway** dabayein.
-
-Update install karne se data nahi jaata.
+WhatsApp: +91 70009 91944
