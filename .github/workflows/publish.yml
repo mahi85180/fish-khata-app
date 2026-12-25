@@ -24,7 +24,7 @@ jobs:
         with:
           tag_name: v${{ inputs.version }}
           target_commitish: main
-          name: Fish Khata ${{ inputs.version }}
+          name: Universal Accounting Book ${{ inputs.version }}
           body_path: incoming/notes.md
           make_latest: 'true'
           files: out/*
