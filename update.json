@@ -1,18 +1,27 @@
 {
-  "version": "10.13.0",
-  "message": "New: one name everywhere — Universal Accounting Book. Invite codes from the seller set up your business by itself. / नया: हर जगह एक नाम — Universal Accounting Book। विक्रेता के इनवाइट कोड से आपका बिज़नेस अपने-आप तैयार।",
+  "version": "10.14.0",
+  "message": "New: take a photo of a purchase bill and it fills itself, correct a wrong bill, barcode with the camera, item lists from Excel, own PIN for the munim, many fixes in stock, profit and GST. / नया: खरीद के बिल की फ़ोटो से एंट्री, गलत बिल सुधारें, कैमरे से बारकोड, Excel से सामान की लिस्ट, मुनीम का अपना PIN, स्टॉक, मुनाफ़े और GST के हिसाब में सुधार।",
   "page": "https://github.com/mahi85180/fish-khata-app/releases/latest",
-  "android": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-android.apk",
-  "windows": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-win-x64.exe",
+  "android": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-android.apk",
+  "windows": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-win-x64.exe",
   "mac": "https://github.com/mahi85180/fish-khata-app/releases/latest",
   "notice": "",
-  "windowsPortable": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-portable.exe",
-  "macArm": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-mac-arm64.dmg",
-  "macX64": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-mac-x64.dmg",
+  "windowsPortable": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-portable.exe",
+  "macArm": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-mac-arm64.dmg",
+  "macX64": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-mac-x64.dmg",
   "payApi": "https://fishkhata.m-singh737475.workers.dev",
   "share": "https://bit.ly/46IRoFU",
-  "linux": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-linux-x86_64.AppImage",
-  "linuxDeb": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.13.0/Universal-Accounting-Book-10.13.0-linux-amd64.deb",
+  "linux": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-linux-x86_64.AppImage",
+  "linuxDeb": "https://github.com/mahi85180/fish-khata-app/releases/download/v10.14.0/Universal-Accounting-Book-10.14.0-linux-amd64.deb",
   "portal": "https://mahi85180.github.io/universal-accounting-book/khata/",
-  "iphone": "https://mahi85180.github.io/universal-accounting-book/app/"
+  "iphone": "https://mahi85180.github.io/universal-accounting-book/app/",
+  "sha": {
+    "Universal-Accounting-Book-10.14.0-android.apk": "cb0201fed9e17ff7e08eb46f49c682c93103101e7664dfe56a9d0f71e9c69115",
+    "Universal-Accounting-Book-10.14.0-linux-amd64.deb": "96e856bf1547a8aeefa6adb6951bd33d32211d3ccd53a89db2e02c055caa6de1",
+    "Universal-Accounting-Book-10.14.0-linux-x86_64.AppImage": "16755effa9116135a2cd589901e9633ea638034fa961b128852439176ea7f404",
+    "Universal-Accounting-Book-10.14.0-mac-arm64.dmg": "ea474def7ffe593eb144ece9750cd41ba1fb4ed4231cb2990ae2aa07a057d636",
+    "Universal-Accounting-Book-10.14.0-mac-x64.dmg": "ef5dbcd13bb31e9a48216f57105bfcc80b5a3a18783f05916ed8bb8b38a3bb83",
+    "Universal-Accounting-Book-10.14.0-portable.exe": "981b2683eba19e18fd4651e5da3757a845c08de2d865855f6d4d821f388320e2",
+    "Universal-Accounting-Book-10.14.0-win-x64.exe": "9cdec054f9b93ec2dd770e078063197d0a4f6bfe34cfaf638d1698bf4241c440"
+  }
 }
