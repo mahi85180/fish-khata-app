@@ -1,5 +1,20 @@
-/* Universal Accounting Book web app 10.14.0 — service worker */
-const V = '10.14.0', C = 'fk-app-' + V;
+/* Universal Accounting Book web app 10.15.0 — service worker */
+const V = '10.15.0', C = 'fk-app-' + V;
+/* corrections of the app that the seller sends from his admin page (src/ota.js): the page puts a signed newer copy into this
+   cache; here it is opened instead of the saved one. A copy that did not get through three starts is not used again. */
+const O = 'fk-ota', num = v => String(v || '0').split('.').reduce((a, x, i) => a + (parseInt(x, 10) || 0) * Math.pow(1000, 2 - i), 0);
+async function otaPage() {
+  try {
+    const o = await caches.open(O), r = await o.match('./state.json'); if (!r) return null;
+    const s = await r.json(); let run = '', page = null;
+    if (s.v && num(s.v) > num(V) && !(s.bad || []).includes(s.v)) {
+      page = await o.match('./p/' + s.v);
+      if (page) { s.n = (s.n || 0) + 1; if (s.n > 3) { s.bad = (s.bad || []).concat(s.v).slice(-8); s.v = ''; s.n = 0; page = null; } else run = s.v; }
+    }
+    s.base = V; s.run = run; await o.put('./state.json', new Response(JSON.stringify(s), { headers: { 'Content-Type': 'application/json' } }));
+    return page;
+  } catch (e) { return null; }
+}
 const CORE = ['./index.html', './manifest.webmanifest', '../icons/apple-touch-icon.png', '../icons/icon-192.png'];
 /* a new release: its files are read fresh from the website into their own cache; the languages already used on this phone too */
 self.addEventListener('install', e => {
@@ -16,9 +31,11 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
-  if (r.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('fk-fresh')) return;
+  if (r.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('fk-fresh') || /\/ota\//.test(u.pathname)) return;
   const page = r.mode === 'navigate' || /\/app\/(index\.html)?$/.test(u.pathname);
   e.respondWith((async () => {
+    if (page) { const n = await otaPage(); if (n) return n; }
+    else if (u.searchParams.get('v') !== V && /\/lang\//.test(u.pathname)) { const n = await (await caches.open(O)).match(r, { ignoreVary: true }); if (n) return n; }   // the words of that copy
     const c = await caches.open(C), key = page ? './index.html' : r;
     const hit = await c.match(key, { ignoreVary: true });
     if (hit) return hit;
